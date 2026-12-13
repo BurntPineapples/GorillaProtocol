@@ -1,13 +1,15 @@
 <div align="center">
 
-# Feral Baboons
+<img src="screenshots/logo.png" alt="Gorilla Protocol" width="520">
 
-**A multiplayer VR horror game for Meta Quest.**
-Climb, run and shoot your way through the dark with friends while something hunts you.
+**A tactical VR team shooter for Meta Quest.**
+Attackers breach, defenders hold. Climb, swing and fight with your arms.
 
-[![Download APK](https://img.shields.io/badge/Download-APK-2ea043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/BurntPineapples/FeralBaboons/releases/latest/download/FeralBaboons.apk)
-[![Latest release](https://img.shields.io/github/v/release/BurntPineapples/FeralBaboons?style=for-the-badge&label=version)](https://github.com/BurntPineapples/FeralBaboons/releases/latest)
-![Platform](https://img.shields.io/badge/Meta%20Quest-2%20%7C%203%20%7C%20Pro-1c1e21?style=for-the-badge&logo=meta&logoColor=white)
+[![Download APK](https://img.shields.io/badge/Download-APK-ed353b?style=for-the-badge&logo=android&logoColor=white)](https://github.com/BurntPineapples/GorillaProtocol/releases/latest/download/GorillaProtocol.apk)
+[![Latest release](https://img.shields.io/github/v/release/BurntPineapples/GorillaProtocol?style=for-the-badge&label=version&color=0b0c0e)](https://github.com/BurntPineapples/GorillaProtocol/releases/latest)
+![Platform](https://img.shields.io/badge/Meta%20Quest-2%20%7C%203%20%7C%203S%20%7C%20Pro-1c1e21?style=for-the-badge&logo=meta&logoColor=white)
+
+[Website](https://gorilla-protocol.pages.dev)
 
 </div>
 
@@ -15,25 +17,22 @@ Climb, run and shoot your way through the dark with friends while something hunt
 
 ## Features
 
-- **Arm-swing movement.** Climb and run on your hands.
-- **Online multiplayer.** Join a lobby and play with friends.
-- **Real VR guns.** Rack the slide, drop the mag, pull a fresh one from your hip, screw on a silencer.
-- **Monsters that come apart.** Shoot limbs off before they reach you.
-
-## Screenshots
-
-*Coming soon.*
+- **Arm-swing movement.** Climb walls, swing across gaps and run on your hands.
+- **Attack and defend.** Round-based matches: attackers breach an objective site, defenders hold it.
+- **12 operators.** Each one has its own gadget, from breach charges to cameras.
+- **Breakable walls.** Shoot or blow your way through.
+- **Parties and custom rooms.** Add friends, group up and queue together, or host a private match with a room code.
 
 ## Install
 
 You need a Meta Quest with **developer mode** turned on and [SideQuest](https://sidequestvr.com/setup-howto) on your PC.
 
-1. Download **[FeralBaboons.apk](https://github.com/BurntPineapples/FeralBaboons/releases/latest/download/FeralBaboons.apk)**.
+1. Download **[GorillaProtocol.apk](https://github.com/BurntPineapples/GorillaProtocol/releases/latest/download/GorillaProtocol.apk)**.
 2. Plug your Quest into your PC and open SideQuest. Wait for the dot in the top left to turn green.
 3. Drag the APK onto the SideQuest window.
-4. On the headset, open **App Library → Unknown Sources → Feral Baboons**.
+4. On the headset, open **App Library → Unknown Sources → Gorilla Protocol**.
 
-> If an older build won't update, uninstall `com.Frootloops.FeralBaboons` in SideQuest first, then install again.
+> Already have it installed? New versions update over the old one. If an old build won't update, uninstall `com.Frootloops.FeralBaboons` in SideQuest first, then install again.
 
 ## Controls
 
@@ -42,10 +41,10 @@ You need a Meta Quest with **developer mode** turned on and [SideQuest](https://
 | Move | Swing your arms against the ground and walls |
 | Grab | Grip |
 | Shoot | Trigger |
+| Use gadget | Y |
 | Drop magazine | A / X |
 | Grab a new magazine | Reach to your hip with your free hand and grip |
-| Fire mode | Click the thumbstick |
-| Chamber a round | Grab the slide or charging handle, pull back, let go |
+| Menus | Press the buttons with your hand |
 
 ---
 
