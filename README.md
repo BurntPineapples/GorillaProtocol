@@ -51,3 +51,7 @@ You need a Meta Quest with **developer mode** turned on and [SideQuest](https://
 <div align="center">
 Made by BurntPineapples
 </div>
+
+## Devs
+
+Burnt Pineapples and Gojo
